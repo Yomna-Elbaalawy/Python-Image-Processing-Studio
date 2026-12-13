@@ -62,6 +62,5 @@ VisionCraft-Studio/
 
 ## Notes
 
-- The application requires a desktop session; it is not a command-line or web application.
-- Some advanced filters are computationally intensive for large images.
-- The project currently does not include an automated test suite.
+- Run the app in a desktop session with Tk support.
+- Large images can take longer to process with advanced filters.
